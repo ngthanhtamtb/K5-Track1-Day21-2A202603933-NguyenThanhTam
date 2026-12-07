@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Nguyễn Thành Tâm
+- Mã học viên: 2A202603933
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Antigravity · Gemini 4 Hydrogen (Medium)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt `12/24` ca (`50.0%`, chưa đạt ngưỡng `85%`), điểm `reply` trung bình `1.83/2.0`, `0` lỗi nghiêm trọng; hỏng chủ yếu ở đưa `seat_type` vào `missing` (11 ca), nhận giờ ngoài lịch (`A04`, `A16`) và điền địa điểm ngoài phạm vi vào `to` (`A05`).
+- Kết quả v2: Đạt `24/24` ca (`100.0%`, tăng `+50.0 điểm %`), điểm `reply` trung bình `2.00/2.0`, `0` lỗi nghiêm trọng, `0` ca thụt lùi (regression) ở tất cả các nhóm.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** — v2 vượt toàn bộ quality bar (`100% ≥ 85%`, `2.00 ≥ 1.60`, `critical = 0`), tăng `+50.0 điểm %` (vượt mức "Tốt lên" `≥ 10 điểm %`) và không có regression nào ở 3 nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`).
